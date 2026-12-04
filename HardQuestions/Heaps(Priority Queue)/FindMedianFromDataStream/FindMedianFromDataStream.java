@@ -1,14 +1,14 @@
+// 295. Find Median from Data Stream
+
 import java.util.Collections;
 import java.util.PriorityQueue;
 
-
 public class FindMedianFromDataStream {
     PriorityQueue<Integer> left;
-        PriorityQueue<Integer> right;
+    PriorityQueue<Integer> right;
 
     public FindMedianFromDataStream() {
         left = new PriorityQueue<>(Collections.reverseOrder());
-
         right = new PriorityQueue<>();
     }
     
