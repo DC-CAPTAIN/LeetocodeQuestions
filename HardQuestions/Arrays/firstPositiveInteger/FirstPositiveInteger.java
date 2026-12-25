@@ -1,3 +1,5 @@
+package HardQuestions.Arrays.firstPositiveInteger;
+
 // 41. First Missing Positive
 // Cyclic sort approach
 
